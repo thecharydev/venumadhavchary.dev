@@ -47,23 +47,22 @@ return [
         ],
         [
             'id' => 'P-03',
-            'name' => 'Cooking Next Big Thing',
-            'status' => 'BREWING...',
-            'badge' => 'LAB / WIP',
-            'featured' => false,
+            'name' => 'CatNotch',
+            'status' => 'ACTIVE BUILD',
+            'badge' => 'MACOS UTILITY',
+            'featured' => true,
             'highlights' => [
-                'Exploration and experimentation with backend architectures in the lab.',
-                'Researching and benchmarking ideas before committing to the next build.',
-                'Currently ideating and prototyping — updates drop on GitHub once scoped.'
+                'Native macOS Dynamic Island-style workspace built around the MacBook notch.',
+                'Includes Now Playing controls, Focus Desk timer, File Shelf, and AI usage tracking.',
+                'Engineered in pure Swift & SwiftUI for Apple Silicon with zero heavy dependencies.'
             ],
-            'type' => 'Exploration & Prototyping',
-            'stack' => 'Open Stack / Systems Engineering',
-            'status_text' => 'In The Lab (Ideation)',
-            'technologies' => ['Backend Exploration', 'System Architecture', 'Prototyping', 'Coffee ☕'],
-            'repo' => 'https://github.com/thecharydev',
+            'type' => 'macOS Notch Utility',
+            'stack' => 'Swift, SwiftUI, AppKit, macOS 14+',
+            'status_text' => 'Open Source (2026)',
+            'technologies' => ['SwiftUI', 'Now Playing', 'File Shelf', 'Focus Timer', 'AI Usage'],
+            'repo' => 'https://github.com/thecharydev/catnotch',
             'type_color' => 'primary',
-            'status_color' => 'tertiary',
-            'is_wip' => true
+            'status_color' => 'secondary'
         ]
     ],
     

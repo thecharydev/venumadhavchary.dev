@@ -39,7 +39,7 @@
     projects: [
       "GarageMitra - Automobile Garage Management SaaS in Laravel, MySQL, NextJS (Active)",
       "Tasker - Full-Stack Monorepo in Go, React/TS, Postgres, Redis, S3 (Active)",
-      "Cooking Next Big Thing - Converting Coffee to Code ☕ (Distributed Go & Redis Microservices)"
+      "CatNotch - Native macOS Dynamic Island-style notch workspace in Swift & SwiftUI (Active)"
     ],
     experience: [
       "Full-Stack Developer — GarageMitra (2025)",
